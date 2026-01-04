@@ -73,27 +73,31 @@ export default function Home() {
                 <div className="h-px w-20 bg-[#3c3c3c]" />
               </div>
               
-              <div className="bg-[#1e1e1e]/50 backdrop-blur-lg border border-[#3c3c3c] rounded-lg p-6 max-w-3xl mx-auto">
+              <div className="bg-[#1e1e1e]/50 backdrop-blur-lg border border-[#3c3c3c] rounded-lg py-6 px-8 max-w-3xl mx-auto">
                 <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2.5">
                     <Image src="/icons/layers-logo.svg" alt="Layers" width={20} height={20} />
-                    <span className="text-sm text-[#8e8e8e]">Layers</span>
+                    <span className="text-sm text-[#8e8e8e] leading-none">Layers</span>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <Image src="/icons/quotient-logo.svg" alt="Quotient" width={20} height={20} className="bg-[#8e8e8e] rounded-sm p-0.5" />
-                    <span className="text-sm text-[#8e8e8e]">Quotient</span>
+                  <div className="flex items-center gap-2.5">
+                    <div className="bg-[#8e8e8e] rounded-sm p-1 flex items-center justify-center">
+                      <Image src="/icons/quotient-logo.svg" alt="Quotient" width={20} height={20} />
+                    </div>
+                    <span className="text-sm text-[#8e8e8e] leading-none">Quotient</span>
                   </div>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2.5">
                     <Image src="/icons/circoolos-logo.svg" alt="Circoolos" width={17} height={17} />
-                    <span className="text-sm text-[#8e8e8e]">Circoolos</span>
+                    <span className="text-sm text-[#8e8e8e] leading-none">Circoolos</span>
                   </div>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2.5">
                     <Image src="/icons/hourglass-logo.svg" alt="Hourglass" width={20} height={20} />
-                    <span className="text-sm text-[#8e8e8e]">Hourglass</span>
+                    <span className="text-sm text-[#8e8e8e] leading-none">Hourglass</span>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <Image src="/icons/commandr-logo.svg" alt="Command+R" width={17} height={17} />
-                    <span className="text-sm text-[#8e8e8e]">Command+R</span>
+                  <div className="flex items-center gap-2.5">
+                    <div className="bg-[#8e8e8e] rounded-sm p-1 flex items-center justify-center">
+                      <Image src="/icons/commandr-logo.svg" alt="Command+R" width={17} height={17} />
+                    </div>
+                    <span className="text-sm text-[#8e8e8e] leading-none">Command+R</span>
                   </div>
                 </div>
               </div>
